@@ -33,7 +33,7 @@ For pre-processing, the KMP algorithm pre-processes pat[] and constructs an auxi
 
 For searching, the value from lps[] is used to decide whether the following characters to be matched. The aim is not to match a character that is known to match. To use lps[] to decide the next positions, start comparing the pat[j] with j = 0 with the current text window characters. Keep matching characters txt[i] and pat[j] and keep incrementing i and j while pat[j] and txt[i] keep matching. When a mismatch is detected, we know that character's pat[0...j-1] match with txt[i-j…i-1]. We also know that lps[j-1] is the count of characters of pat[0…j-1] that are both proper prefixes and suffixes. From the above two points, we can conclude that these lps[j-1] characters do not need to be matched with txt[i-j…i-1] because these characters are known to be matched. 
 
-
+## 
 Problem Faced: Compare words in the web pages with the positive, negative, and neutral English words using a String-Matching algorithm  
 New String-Matching Algorithm Applied: Z algorithm
 
